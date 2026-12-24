@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://denisnascimento92.github.io/valdoria/sitemap.xml
