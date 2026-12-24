@@ -33,6 +33,10 @@ h3 { font-size: 23px; line-height: 1.1; }
 .topo-site { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; justify-content: space-between; gap: 6px 24px; padding: 8px max(var(--lado), calc(50% - 620px)); background: var(--tinta); color: var(--creme); }
 .marca { font-size: 25px; line-height: 1; text-decoration: none; white-space: nowrap; color: var(--ouro); }
 .marca small { font-size: 0.68em; color: var(--creme); }
+/* Trocar de idioma: no computador, depois do menu; no celular, ao lado do nome. */
+.idioma { order: 1; padding: 9px 12px; font-size: 15px; font-weight: 800; text-decoration: none; border: 3px solid #5a6b77; border-radius: 9px; }
+.idioma:hover { border-color: var(--ouro); }
+.topo-site nav { margin-left: auto; }
 .topo-site nav { display: flex; align-items: center; gap: 4px; }
 .topo-site nav a { padding: 12px 14px 8px; font-weight: 800; text-decoration: none; border-bottom: 4px solid transparent; }
 .topo-site nav a:hover, .topo-site nav a[aria-current] { border-color: var(--cachecol); }
@@ -274,13 +278,14 @@ input[type=range]::-moz-range-thumb { width: 26px; height: 26px; border: 4px sol
   .raridades { grid-template-columns: repeat(4, minmax(0, 1fr)); } .raridades li { font-size: 13px; overflow-wrap: anywhere; } .raridades li { line-height: 1.2; }
   .trajes, .montarias { grid-template-columns: 1fr 1fr; } .auras, .fatos, .fatos.quatro, .passos, .passos.safari, .sis .perguntas, .bencaos { grid-template-columns: 1fr; }
   .bichos { grid-template-columns: 1fr 1fr; } .plantas, .reliquias { grid-template-columns: 1fr 1fr; } .cores { grid-template-columns: 1fr 1fr; } .cores li:last-child { grid-column: 1 / -1; }
-  .ascensao ol { gap: 5px; } .ascensao b { font-size: 21px; } .ascensao small { font-size: 13px; }
+  .ascensao ol { gap: 5px; } .ascensao b { font-size: 21px; } .ascensao small { font-size: 12px; margin-inline: -4px; }
   .ligas { grid-template-columns: 1fr; height: auto; } .ligas li { height: auto; min-height: 0; border-radius: 8px; display: flex; justify-content: space-between; padding: 6px 12px; } .ligas small { font-size: 15px; }
   .estatuas { grid-template-columns: repeat(3, minmax(0, 1fr)); } .provador .corpo { margin-inline: -10px; }
   .lugar .cena { height: 640px; --k: 1; } .lugar ul { flex-wrap: wrap; bottom: 26px; } .lugar li { flex: 0 0 31%; } .lugar li.boss { flex: 0 0 64%; order: -1; } .lugar li b { font-size: 13px; padding-inline: 5px; } .lugar li.bat img { margin-bottom: 0; } .placa { top: 18px; padding: 12px 16px 14px; } .placa h2 { font-size: 28px; } .placa p { font-size: 15px; }
   .reinos { grid-template-columns: 1fr 1fr; } .reinos li { height: 120px; }
   .baixa > .largura { flex-direction: column; align-items: flex-start; } .aparelho { align-self: center; }
   footer nav { margin: 0; }
+  .idioma { position: absolute; top: 4px; right: var(--lado); min-height: 0; padding: 6px 0; border: 0; text-decoration: underline; text-underline-offset: 3px; } .topo-site nav { margin-left: 0; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before { animation: none !important; transition: none !important; } }
 @media (min-width: 1001px) { .abertura .miolo > .acoes { max-width: none; flex-wrap: nowrap; } .abertura .acoes > * { flex: none; } }
