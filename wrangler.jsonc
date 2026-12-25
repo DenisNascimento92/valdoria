@@ -1,0 +1,7 @@
+{
+  // Cloudflare: cada envio para o main publica o site em valdoria.com.br.
+  "name": "valdoria-site",
+  "compatibility_date": "2026-12-25",
+  "assets": { "directory": ".", "not_found_handling": "404-page" },
+  "routes": [{ "pattern": "valdoria.com.br", "custom_domain": true }]
+}
