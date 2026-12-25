@@ -1,3 +1,3 @@
 # Valdória
 
-Site do jogo: https://denisnascimento92.github.io/valdoria/
+Site do jogo: https://valdoria.com.br/
