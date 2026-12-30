@@ -291,3 +291,5 @@ input[type=range]::-moz-range-thumb { width: 26px; height: 26px; border: 4px sol
 @media (min-width: 1001px) { .abertura .miolo > .acoes { max-width: none; flex-wrap: nowrap; } .abertura .acoes > * { flex: none; } }
 .abertura .miolo > p { font-weight: 800; }
 @media (min-width: 1001px) and (max-height: 760px) { .lia { width: 200px; } }
+
+/* discord */ .comunidade { background: #5865f2; color: #fff; padding-block: 60px; text-align: center; } .comunidade p { margin: 12px auto 24px; max-width: 34em; }
